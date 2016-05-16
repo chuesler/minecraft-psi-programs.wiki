@@ -1,0 +1,5 @@
+# Useful Programs
+
+## Break Block Sequence
+
+`{spellName:"Break Block Sequence",uuidMost:749101670815321525L,validSpell:1b,spellList:[0:{data:{key:"selectorCaster"},x:3,y:2},1:{data:{params:{_target:1},key:"operatorEntityLook"},x:3,y:3},2:{data:{key:"constantNumber",constantValue:"0"},x:3,y:5},3:{data:{params:{_target:3},key:"operatorEntityPosition"},x:4,y:2},4:{data:{params:{_ray:3,_max:0,_position:1},key:"operatorVectorRaycast"},x:4,y:3},5:{data:{params:{_max:4,_target:2,_position:1},key:"trickBreakInSequence"},x:4,y:4},6:{data:{params:{_x:3,_y:4,_z:2},key:"operatorVectorConstruct"},x:4,y:5},7:{data:{key:"constantNumber",constantValue:"0"},x:4,y:6},8:{data:{params:{_target:2},key:"connector"},x:5,y:4},9:{data:{key:"constantNumber",constantValue:"5"},x:5,y:5}],uuidLeast:-6749363351268751749L}`
